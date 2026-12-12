@@ -6,6 +6,8 @@ The entry is 158 characters, inside the 1-160 gate.
 
 import os
 
+# Sunday close call anchored to Friday's verified $46,802 close; the single
+# catalyst is Fidelity FBTC's two consecutive outflow prints ($121.4M, $41.2M).
 TEXT = "BTC closes Sunday at $46,380, below Friday's $46,802 close, as Fidelity's FBTC $121.4M Friday outflow, after Thursday's $41.2M exit, keeps sellers in control."
 
 def main():
